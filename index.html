@@ -1,2 +1,116 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
 <meta charset="utf-8">
-<h1 dir="rtl">سلام، سایت من ساخته شد</h1>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sina</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#141414;--ink:#f2f0e6;--blue:#6cb6ff;--line:#4a4128;color-scheme:dark}
+h2{color:#c9a227}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9}
+main{max-width:640px;margin:auto;padding:0 22px 48px}
+section{border-top:2px solid var(--line);margin-top:36px;padding-top:12px}
+a{color:var(--blue);overflow-wrap:anywhere}
+section{animation:rise .7s both}
+main>section:nth-of-type(1){animation-delay:2.6s}
+main>section:nth-of-type(2){animation-delay:2.85s}
+main>section:nth-of-type(3){animation-delay:3.1s}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}}
+
+header{
+  height:220px;
+  display:grid;
+  place-items:center;
+  background:#1f5f45;
+  color:#f2e3a8;
+  direction:ltr;
+  border-radius:0 0 0 90px;
+  padding:28px 16px 32px;
+  box-sizing:border-box;
+  transform-origin:top center;
+  will-change:height,border-radius;
+  animation:lift 1.15s 1.55s cubic-bezier(.33,1,.68,1) both;
+}
+.header-inner{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:14px;
+  text-align:center;
+}
+h1{
+  margin:0;
+  font-size:5rem;
+  line-height:1;
+  will-change:transform,opacity;
+  animation:pop 1s cubic-bezier(.2,1.35,.4,1) both,settle 1.15s 1.55s cubic-bezier(.33,1,.68,1) forwards;
+}
+.skills{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:6px 18px;
+  margin:0;
+  padding:0;
+  list-style:none;
+  font-size:0.95rem;
+  direction:rtl;
+  line-height:1.6;
+}
+.skills li{opacity:0}
+.skills li::before{content:"• "}
+.skills li:nth-child(1){animation:skillLeft .5s 2.45s cubic-bezier(.22,1,.36,1) both}
+.skills li:nth-child(2){animation:skillUp .5s 2.58s cubic-bezier(.22,1,.36,1) both}
+.skills li:nth-child(3){animation:skillRight .5s 2.71s cubic-bezier(.22,1,.36,1) both}
+
+@keyframes pop{
+  from{opacity:0;transform:scale(.35)}
+  to{opacity:1;transform:scale(3.4)}
+}
+@keyframes settle{
+  to{transform:scale(1)}
+}
+@keyframes lift{
+  from{height:100dvh;border-radius:0}
+}
+@keyframes skillLeft{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+@keyframes skillUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes skillRight{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+
+@media(prefers-reduced-motion:reduce){
+  header,h1,section,.skills li{animation:none}
+  h1{transform:none}
+  .skills li{opacity:1}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="header-inner">
+<h1>sina</h1>
+<ul class="skills">
+<li>طراحی سایت</li>
+<li>برنامه نویسی</li>
+<li>مسلط به هوش مصنوعی</li>
+</ul>
+</div>
+</header>
+<main>
+<section>
+<h2>تماس با من</h2>
+<p>تلگرام: <a href="https://t.me/Sina_vlipor" dir="ltr">@Sina_vlipor</a></p>
+<p>ایمیل: <a href="mailto:sina1389vlipor@gmail.com">sina1389vlipor@gmail.com</a></p>
+</section>
+<section>
+<h2>نمونه‌کارها</h2>
+<p>به‌زودی اضافه می‌شوند.</p>
+</section>
+<section>
+<h2>دوره‌های گذرانده‌شده</h2>
+<p><a href="https://academy.claude.com/verify/e688a6b7764bb6d40bf99599d021fc5d">Claude Academy</a></p>
+<p><a href="https://oaiacademy.credential.net/615d3f8c-86bb-498c-8399-a65cee07b26a">نشان دوره از آکادمی OpenAI</a></p>
+</section>
+</main>
+</body>
+</html>
